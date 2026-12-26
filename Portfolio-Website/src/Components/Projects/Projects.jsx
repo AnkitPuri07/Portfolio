@@ -1,32 +1,35 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import ProjectCard from "../ProjectCard/ProjectCard";
-import MunicipalSS from '../../assets/Municipal.png';
-import MovieFinderSS from '../../assets/MovieFinder.png';
-import PortfolioSS from '../../assets/HTML.jpg';
+import ProjectModal from "../ProjectModal/ProjectModal";
 
 function Projects() {
+  const [selectedProject, setSelectedProject] = useState(null);
+
   const ProjectsInfo = [
     {
       id: "1",
-      name: "Municipal-Website",
-      img: MunicipalSS,
-      source: "https://municipal-website-ankit.vercel.app/",
-      description: "Modern, community-focused platform improving local government interaction"
+      name: "CivicConnect",
+      img: "/projects/civicconnect.png",
+      tech: ["React", "Spring Boot", "PostgreSQL"],
+      description: "A complaint platform where citizens submit, track and rate complaints, and administrators review and assign them to staff.",
+      solved: "Citizens can reach authorities directly and see who is handling their complaint.",
     },
     {
       id: "2",
-      name: "MovieFinder",
-      img: MovieFinderSS,
-      source: "https://movie-finder-ankit.vercel.app/",
-      description: "A sleek movie search app showcasing modern development capabilities"
+      name: "BookVerse",
+      img: "/projects/bookverse.png",
+      tech: ["Next.js", "Spring Boot", "PostgreSQL"],
+      description: "Track books you've read, then exchange or sell them. 3rd place in a college backend competition.",
+      solved: "Read books sitting unused can find a new reader at a fair price. I worked on database and system design, including load balancing.",
     },
     {
       id: "3",
-      name: "BookVerse",
-      img: PortfolioSS,
-      source: "#",
-      description: "Currently in development - Coming soon!"
+      name: "LevellingUp",
+      img: "/projects/levellingup.png",
+      tech: ["Next.js", "Spring Boot", "PostgreSQL"],
+      description: "Tasks, journal, daily to yearly goals, XP, achievements and streak freezers.",
+      solved: "Helps me track my progress and stay motivated to finish tasks. A mobile app is planned.",
     },
   ];
 
@@ -43,7 +46,7 @@ function Projects() {
           <h2 className="text-4xl md:text-5xl font-bold gradient-text mb-4">My Projects</h2>
           <div className="w-24 h-1 bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] mx-auto rounded-full mb-4" />
           <p className="text-[var(--text-muted)] max-w-2xl mx-auto">
-            Explore my latest work. Each project represents my commitment to creating beautiful, functional web applications.
+            Click a project to see what it does, what I solved, and the tech stack behind it.
           </p>
         </motion.div>
 
@@ -62,15 +65,12 @@ function Projects() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              <ProjectCard
-                name={project.name}
-                img={project.img}
-                source={project.source}
-                description={project.description}
-              />
+              <ProjectCard project={project} onSelect={setSelectedProject} />
             </motion.div>
           ))}
         </motion.div>
+
+        <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />
       </div>
     </section>
   );

@@ -7,7 +7,7 @@ function Education() {
     {
       degree: "BCA",
       institution: "Tribhuvan University (TIC)",
-      year: "Currently Studying (1st Sem)",
+      year: "5th Semester (Currently Studying)",
       gpa: "3.55",
       icon: GraduationCap,
     },

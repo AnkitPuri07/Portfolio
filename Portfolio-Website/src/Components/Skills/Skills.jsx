@@ -4,12 +4,13 @@ import skillsInformation from '../SkillsInfo/SkillsInfo.js';
 import SkillCard from '../SkillCard/SkillCard.jsx';
 
 function Skills() {
-  const [selectedType, setSelectedType] = useState("frontend");
+  const [selectedType, setSelectedType] = useState("backend");
 
   const categories = [
+    { id: "backend", label: "Backend" },
+    { id: "data", label: "Data" },
     { id: "frontend", label: "Frontend" },
     { id: "tools", label: "Tools" },
-    { id: "others", label: "Others" },
   ];
 
   const filteredSkills = skillsInformation.filter(
@@ -62,11 +63,7 @@ function Skills() {
                 exit={{ opacity: 0, scale: 0.8 }}
                 transition={{ duration: 0.4, delay: index * 0.05 }}
               >
-                <SkillCard
-                  Name={skill.Name}
-                  proficiency={skill.Proficiency}
-                  img={skill.img}
-                />
+                <SkillCard Name={skill.Name} />
               </motion.div>
             ))}
           </AnimatePresence>

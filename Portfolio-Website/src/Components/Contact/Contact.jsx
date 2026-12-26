@@ -1,7 +1,7 @@
 import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import emailjs from "emailjs-com";
-import { FaGithub, FaLinkedin, FaInstagram, FaFacebook } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { Send, Download, Mail, MapPin } from "lucide-react";
 
 function Contact() {
@@ -39,8 +39,6 @@ function Contact() {
   const socialLinks = [
     { icon: FaGithub, href: "https://github.com/AnkitPuri07", color: "hover:text-white" },
     { icon: FaLinkedin, href: "https://www.linkedin.com/in/ankit-puri-838899321", color: "hover:text-blue-400" },
-    { icon: FaInstagram, href: "https://www.instagram.com/ankit_ho_k?igsh=dnB1Z2ZvYmE1ZjRv", color: "hover:text-pink-400" },
-    { icon: FaFacebook, href: "https://www.facebook.com/share/16Z4TYevdV/", color: "hover:text-blue-500" },
   ];
 
   return (

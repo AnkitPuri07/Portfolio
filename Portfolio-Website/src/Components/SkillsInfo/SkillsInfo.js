@@ -1,80 +1,31 @@
-import JavascriptImage from '../../assets/JavaScript.jpg'
-import ReactImage from '../../assets/React.jpg'
-import HTMLImage from '../../assets/HTML.jpg'
-import TailwindImage from '../../assets/Tailwind.jpg'
-import NPMImage from '../../assets/NPM.jpg'
-import gitImage from '../../assets/git.jpg'
-import VsImage from '../../assets/VS.jpg'
-import Node from '../../assets/node-js.jpg'
-import Next from '../../assets/Next-js.jpg'
-
 const skillsInformation = [
-  // --- FRONT END SKILLS ---
-  {
-    id: 1,
-    Name: 'React',
-    Proficiency: 60,
-    img: ReactImage, 
-    SkillType: 'frontend'
-  },
-  {
-    id: 2,
-    Name: 'JavaScript',
-    Proficiency: 75,
-    img: JavascriptImage, // Replace with your 'JavascriptImage' variable
-    SkillType: 'frontend'
-  },
-  {
-    id: 3,
-    Name: 'HTML',
-    Proficiency: 90,
-    img: HTMLImage, // Replace with your 'HTMLImage' variable
-    SkillType: 'frontend'
-  },
-  {
-    id: 4,
-    Name: 'Tailwind CSS',
-    Proficiency: 80,
-    img: TailwindImage, // Replace with your 'TailwindImage' variable
-    SkillType: 'frontend'
-  },
-  // --- TOOLS SKILLS ---
-  {
-    id: 5,
-    Name: 'Git',
-    Proficiency: 85,
-    img: gitImage, // Replace with your 'gitImage' variable
-    SkillType: 'tools'
-  },
-  {
-    id: 6,
-    Name: 'VS Code',
-    Proficiency: 75,
-    img: VsImage, // Replace with your 'VsImage' variable
-    SkillType: 'tools'
-  },
-  {
-    id: 7,
-    Name: 'npm',
-    Proficiency: 65,
-    img: NPMImage, // Replace with your 'NPMImage' variable
-    SkillType: 'tools'
-  },
-  // --- OTHER SKILLS ---
-  {
-    id: 8,
-    Name: 'Next.js',
-    Proficiency: 30,
-    img: Next, // Replace with your actual image variable
-    SkillType: 'others'
-  },
-  {
-    id: 9,
-    Name: 'Node.js',
-    Proficiency: 40,
-    img: Node, // Replace with your actual image variable
-    SkillType: 'others'
-  }
+  // --- BACKEND ---
+  { id: 1, Name: 'Java', SkillType: 'backend' },
+  { id: 2, Name: 'Spring Boot', SkillType: 'backend' },
+  { id: 3, Name: 'REST APIs', SkillType: 'backend' },
+  { id: 4, Name: 'gRPC', SkillType: 'backend' },
+  { id: 5, Name: 'Microservices', SkillType: 'backend' },
+  { id: 6, Name: 'Feign Client', SkillType: 'backend' },
+  { id: 7, Name: 'Keycloak', SkillType: 'backend' },
+  // --- DATA ---
+  { id: 8, Name: 'PostgreSQL', SkillType: 'data' },
+  { id: 9, Name: 'Oracle', SkillType: 'data' },
+  { id: 10, Name: 'Redis', SkillType: 'data' },
+  { id: 11, Name: 'RabbitMQ', SkillType: 'data' },
+  // --- FRONTEND ---
+  { id: 12, Name: 'JavaScript', SkillType: 'frontend' },
+  { id: 13, Name: 'React', SkillType: 'frontend' },
+  { id: 14, Name: 'Next.js', SkillType: 'frontend' },
+  { id: 15, Name: 'HTML', SkillType: 'frontend' },
+  { id: 16, Name: 'CSS', SkillType: 'frontend' },
+  { id: 17, Name: 'Tailwind CSS', SkillType: 'frontend' },
+  // --- TOOLS ---
+  { id: 18, Name: 'Docker', SkillType: 'tools' },
+  { id: 19, Name: 'Linux', SkillType: 'tools' },
+  { id: 20, Name: 'Git', SkillType: 'tools' },
+  { id: 21, Name: 'GitHub', SkillType: 'tools' },
+  { id: 22, Name: 'Postman', SkillType: 'tools' },
+  { id: 23, Name: 'Swagger', SkillType: 'tools' },
 ];
 
 export default skillsInformation;

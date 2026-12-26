@@ -94,7 +94,7 @@ function Home() {
           <div className='flex flex-col items-center md:items-start text-center md:text-left flex-1'>
             <motion.div variants={itemVariants} className="flex items-center gap-2 mb-2">
               <span className="px-3 py-1 text-sm font-medium rounded-full bg-[var(--accent-primary)]/10 text-[var(--accent-primary)] border border-[var(--accent-primary)]/20">
-                Available for opportunities
+                Open to opportunities. Kathmandu, Nepal.
               </span>
             </motion.div>
 
@@ -103,7 +103,7 @@ function Home() {
               className='text-4xl sm:text-5xl md:text-6xl font-bold mb-4'
             >
               <span className='text-[var(--text-primary)]'>Hello, I'm </span>
-              <span className='gradient-text'>Ankit</span>
+              <span className='gradient-text'>Ankit Puri</span>
             </motion.h1>
 
             <motion.div
@@ -111,14 +111,14 @@ function Home() {
               className="flex items-center gap-2 text-xl sm:text-2xl md:text-3xl font-semibold text-[var(--text-secondary)] mb-4"
             >
               <Code className="w-6 h-6 text-[var(--accent-primary)]" />
-              <span>Front End Developer</span>
+              <span>Java Full Stack Developer</span>
             </motion.div>
 
             <motion.p
               variants={itemVariants}
               className='text-[var(--text-muted)] text-lg max-w-xl mb-8 leading-relaxed'
             >
-              I craft modern, responsive, and professional web interfaces with clean code and best practices. Passionate about creating seamless user experiences.
+              I build backends with Java and Spring Boot, and web apps with React and Next.js.
             </motion.p>
 
             <motion.div

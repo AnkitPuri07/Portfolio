@@ -1,14 +1,12 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { FaGithub, FaLinkedin, FaInstagram, FaFacebook, FaHeart } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaHeart } from "react-icons/fa";
 import { ArrowUp } from "lucide-react";
 
 function Footer() {
   const socialLinks = [
     { icon: FaGithub, href: "https://github.com/AnkitPuri07", label: "GitHub" },
     { icon: FaLinkedin, href: "https://www.linkedin.com/in/ankit-puri-838899321", label: "LinkedIn" },
-    { icon: FaInstagram, href: "https://www.instagram.com/ankit_ho_k?igsh=dnB1Z2ZvYmE1ZjRv", label: "Instagram" },
-    { icon: FaFacebook, href: "https://www.facebook.com/share/16Z4TYevdV/", label: "Facebook" },
   ];
 
   const scrollToTop = () => {
@@ -35,7 +33,7 @@ function Footer() {
             className="text-center"
           >
             <h3 className="text-2xl font-bold gradient-text mb-2">Ankit Puri</h3>
-            <p className="text-[var(--text-muted)]">Front End Developer</p>
+            <p className="text-[var(--text-muted)]">Java Full Stack Developer</p>
           </motion.div>
 
           <motion.div

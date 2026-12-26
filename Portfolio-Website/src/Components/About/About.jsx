@@ -1,14 +1,14 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code, Server, Globe, Coffee } from 'lucide-react';
+import { GraduationCap, Server, MapPin, Terminal } from 'lucide-react';
 import aboutPhoto from '../../assets/Ankit-portfolio.jpg';
 
 function About() {
   const highlights = [
-    { icon: Code, text: "Clean Code" },
-    { icon: Server, text: "Scalable Solutions" },
-    { icon: Globe, text: "Modern Web" },
-    { icon: Coffee, text: "Always Learning" },
+    { icon: GraduationCap, text: "BCA, 5th Semester" },
+    { icon: Server, text: "Java Trainee at Yenya Soft" },
+    { icon: MapPin, text: "Kathmandu, Nepal" },
+    { icon: Terminal, text: "I use Linux" },
   ];
 
   return (
@@ -53,15 +53,15 @@ function About() {
             transition={{ duration: 0.6, delay: 0.4 }}
           >
             <h3 className="text-2xl md:text-3xl font-bold text-[var(--text-primary)] mb-6">
-              I'm Ankit, a passionate <span className="gradient-text">Front-End Developer</span>
+              I'm Ankit, a <span className="gradient-text">Java Full Stack Developer</span>
             </h3>
 
             <div className="space-y-4 text-[var(--text-secondary)] text-lg leading-relaxed mb-8">
               <p>
-                I build modern, responsive, and professional web applications with a focus on clean code and exceptional user experiences. My passion lies in transforming ideas into pixel-perfect digital realities.
+                I'm a 5th semester BCA student at Texas International College (Tribhuvan University), and I spent 6 months as a Java Software Developer Trainee at Yenya Soft.
               </p>
               <p>
-                Currently expanding my expertise in backend development with Java and Node.js, working towards becoming a well-rounded full-stack developer. I believe in continuous learning and staying up-to-date with the latest technologies.
+                I build backends with Java and Spring Boot, and web apps with React and Next.js. I use Linux.
               </p>
             </div>
 
