@@ -4,6 +4,8 @@ import { X } from 'lucide-react';
 
 function ProjectModal({ project, onClose }) {
   useEffect(() => {
+    if (!project) return;
+
     const handleKey = (e) => {
       if (e.key === 'Escape') onClose();
     };
@@ -13,7 +15,7 @@ function ProjectModal({ project, onClose }) {
       window.removeEventListener('keydown', handleKey);
       document.body.style.overflow = '';
     };
-  }, [onClose]);
+  }, [onClose, project]);
 
   return (
     <AnimatePresence>

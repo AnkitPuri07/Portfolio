@@ -10,7 +10,7 @@ function Projects() {
     {
       id: "1",
       name: "CivicConnect",
-      img: "/projects/civicconnect.png",
+      img: "/projects/civicconnect.svg",
       tech: ["React", "Spring Boot", "PostgreSQL"],
       description: "A complaint platform where citizens submit, track and rate complaints, and administrators review and assign them to staff.",
       solved: "Citizens can reach authorities directly and see who is handling their complaint.",
@@ -18,7 +18,7 @@ function Projects() {
     {
       id: "2",
       name: "BookVerse",
-      img: "/projects/bookverse.png",
+      img: "/projects/bookverse.svg",
       tech: ["Next.js", "Spring Boot", "PostgreSQL"],
       description: "Track books you've read, then exchange or sell them. 3rd place in a college backend competition.",
       solved: "Read books sitting unused can find a new reader at a fair price. I worked on database and system design, including load balancing.",
@@ -26,7 +26,7 @@ function Projects() {
     {
       id: "3",
       name: "LevellingUp",
-      img: "/projects/levellingup.png",
+      img: "/projects/levellingup.svg",
       tech: ["Next.js", "Spring Boot", "PostgreSQL"],
       description: "Tasks, journal, daily to yearly goals, XP, achievements and streak freezers.",
       solved: "Helps me track my progress and stay motivated to finish tasks. A mobile app is planned.",

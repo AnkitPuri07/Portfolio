@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="CivicConnect: a complaint document moving through Submitted, Assigned and Resolved stages, ending with a star rating">
+  <defs>
+    <linearGradient id="cc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#1a0a2e"/>
+    </linearGradient>
+    <linearGradient id="cc-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B00"/>
+      <stop offset="1" stop-color="#FFD93D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#cc-bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <line x1="0" y1="75" x2="800" y2="75"/><line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="225" x2="800" y2="225"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="375" x2="800" y2="375"/>
+    <line x1="100" y1="0" x2="100" y2="450"/><line x1="200" y1="0" x2="200" y2="450"/><line x1="300" y1="0" x2="300" y2="450"/><line x1="400" y1="0" x2="400" y2="450"/><line x1="500" y1="0" x2="500" y2="450"/><line x1="600" y1="0" x2="600" y2="450"/><line x1="700" y1="0" x2="700" y2="450"/>
+  </g>
+
+  <!-- Complaint document -->
+  <g transform="translate(80, 160)">
+    <rect x="0" y="0" width="130" height="150" rx="12" fill="#1F1F33" stroke="#FF6B00" stroke-width="3"/>
+    <rect x="18" y="26" width="94" height="10" rx="5" fill="#FF6B00"/>
+    <rect x="18" y="50" width="70" height="8" rx="4" fill="#9ca3af" opacity="0.8"/>
+    <rect x="18" y="68" width="94" height="8" rx="4" fill="#9ca3af" opacity="0.6"/>
+    <rect x="18" y="86" width="58" height="8" rx="4" fill="#9ca3af" opacity="0.6"/>
+    <circle cx="100" cy="20" r="18" fill="#FF6B00"/>
+    <text x="100" y="26" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0A0A0A" text-anchor="middle">!</text>
+  </g>
+  <text x="145" y="345" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#EAEAEA" text-anchor="middle">Complaint</text>
+
+  <!-- Flow arrows -->
+  <path d="M 225 235 H 285" stroke="url(#cc-accent)" stroke-width="5" stroke-linecap="round" marker-end="url(#cc-arrow)"/>
+  <path d="M 385 235 H 445" stroke="url(#cc-accent)" stroke-width="5" stroke-linecap="round" marker-end="url(#cc-arrow)"/>
+  <path d="M 545 235 H 605" stroke="url(#cc-accent)" stroke-width="5" stroke-linecap="round" marker-end="url(#cc-arrow)"/>
+  <defs>
+    <marker id="cc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#FFD93D"/>
+    </marker>
+  </defs>
+
+  <!-- Step 1: Submitted -->
+  <g transform="translate(295, 170)">
+    <circle cx="40" cy="40" r="40" fill="#1F1F33" stroke="#FF6B00" stroke-width="3"/>
+    <path d="M 24 40 L 36 52 L 58 28" stroke="#FFD93D" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="335" y="285" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#EAEAEA" text-anchor="middle">Submitted</text>
+
+  <!-- Step 2: Assigned -->
+  <g transform="translate(455, 170)">
+    <circle cx="40" cy="40" r="40" fill="#1F1F33" stroke="#FF6B00" stroke-width="3"/>
+    <circle cx="40" cy="30" r="11" fill="none" stroke="#FFD93D" stroke-width="5"/>
+    <path d="M 20 66 C 20 50 60 50 60 66" fill="none" stroke="#FFD93D" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="495" y="285" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#EAEAEA" text-anchor="middle">Assigned</text>
+
+  <!-- Step 3: Resolved -->
+  <g transform="translate(615, 170)">
+    <circle cx="40" cy="40" r="40" fill="#1F1F33" stroke="#FF6B00" stroke-width="3"/>
+    <path d="M 22 22 L 58 58 M 58 22 L 22 58" stroke="#FFD93D" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="655" y="285" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#EAEAEA" text-anchor="middle">Resolved</text>
+
+  <!-- Star rating row -->
+  <g transform="translate(258, 355)">
+    <path d="M 20 0 l 7.6 15.4 17 2.5 -12.3 12 2.9 16.9 -15.2 -8 -15.2 8 2.9 -16.9 -12.3 -12 17 -2.5 z" fill="#FFD93D"/>
+    <path d="M 80 0 l 7.6 15.4 17 2.5 -12.3 12 2.9 16.9 -15.2 -8 -15.2 8 2.9 -16.9 -12.3 -12 17 -2.5 z" fill="#FFD93D"/>
+    <path d="M 140 0 l 7.6 15.4 17 2.5 -12.3 12 2.9 16.9 -15.2 -8 -15.2 8 2.9 -16.9 -12.3 -12 17 -2.5 z" fill="#FFD93D"/>
+    <path d="M 200 0 l 7.6 15.4 17 2.5 -12.3 12 2.9 16.9 -15.2 -8 -15.2 8 2.9 -16.9 -12.3 -12 17 -2.5 z" fill="#FFD93D"/>
+    <path d="M 260 0 l 7.6 15.4 17 2.5 -12.3 12 2.9 16.9 -15.2 -8 -15.2 8 2.9 -16.9 -12.3 -12 17 -2.5 z" fill="none" stroke="#9ca3af" stroke-width="2"/>
+  </g>
+</svg>

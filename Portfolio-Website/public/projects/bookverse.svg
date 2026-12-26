@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="BookVerse: a bookshelf where two books are being exchanged, with a price tag">
+  <defs>
+    <linearGradient id="bv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#1a0a2e"/>
+    </linearGradient>
+    <linearGradient id="bv-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B00"/>
+      <stop offset="1" stop-color="#FFD93D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bv-bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <line x1="0" y1="75" x2="800" y2="75"/><line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="225" x2="800" y2="225"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="375" x2="800" y2="375"/>
+    <line x1="100" y1="0" x2="100" y2="450"/><line x1="200" y1="0" x2="200" y2="450"/><line x1="300" y1="0" x2="300" y2="450"/><line x1="400" y1="0" x2="400" y2="450"/><line x1="500" y1="0" x2="500" y2="450"/><line x1="600" y1="0" x2="600" y2="450"/><line x1="700" y1="0" x2="700" y2="450"/>
+  </g>
+
+  <!-- Bookshelf frame -->
+  <rect x="120" y="80" width="560" height="290" rx="16" fill="#1F1F33" stroke="#FF6B00" stroke-width="4"/>
+  <!-- shelves -->
+  <rect x="140" y="195" width="520" height="10" rx="4" fill="#2E2E44"/>
+  <rect x="140" y="310" width="520" height="10" rx="4" fill="#2E2E44"/>
+
+  <!-- Books on top shelf -->
+  <rect x="165" y="110" width="34" height="85" rx="4" fill="#FF6B00"/>
+  <rect x="205" y="118" width="34" height="77" rx="4" fill="#FFD93D"/>
+  <rect x="245" y="105" width="34" height="90" rx="4" fill="#3b82f6"/>
+  <rect x="285" y="120" width="34" height="75" rx="4" fill="#9ca3af"/>
+
+  <!-- Swap arrows between the two exchanged books -->
+  <g stroke="url(#bv-accent)" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M 390 140 C 420 110 470 110 500 140" marker-end="url(#bv-arrow1)"/>
+    <path d="M 500 175 C 470 205 420 205 390 175" marker-end="url(#bv-arrow2)"/>
+  </g>
+  <defs>
+    <marker id="bv-arrow1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#FFD93D"/>
+    </marker>
+    <marker id="bv-arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#FF6B00"/>
+    </marker>
+  </defs>
+
+  <!-- The two exchanged books -->
+  <g transform="translate(530, 108) rotate(-6)">
+    <rect x="0" y="0" width="40" height="88" rx="5" fill="#FF6B00"/>
+    <rect x="7" y="14" width="26" height="6" rx="3" fill="#0A0A0A" opacity="0.5"/>
+  </g>
+  <g transform="translate(600, 112) rotate(5)">
+    <rect x="0" y="0" width="40" height="84" rx="5" fill="#FFD93D"/>
+    <rect x="7" y="14" width="26" height="6" rx="3" fill="#0A0A0A" opacity="0.5"/>
+  </g>
+
+  <!-- Books on middle shelf -->
+  <rect x="170" y="230" width="34" height="80" rx="4" fill="#3b82f6"/>
+  <rect x="210" y="238" width="34" height="72" rx="4" fill="#FFD93D"/>
+  <rect x="250" y="228" width="34" height="82" rx="4" fill="#9ca3af"/>
+  <rect x="290" y="240" width="34" height="70" rx="4" fill="#FF6B00"/>
+
+  <!-- Books on bottom shelf -->
+  <rect x="180" y="350" width="34" height="80" rx="4" fill="#9ca3af"/>
+  <rect x="220" y="358" width="34" height="72" rx="4" fill="#FF6B00"/>
+  <rect x="260" y="348" width="34" height="82" rx="4" fill="#3b82f6"/>
+
+  <!-- Price tag -->
+  <g transform="translate(545, 335) rotate(12)">
+    <path d="M 0 18 L 18 0 L 110 0 L 110 70 L 18 70 L 0 52 Z" fill="#FFD93D"/>
+    <circle cx="18" cy="35" r="7" fill="#0A0A0A"/>
+    <text x="62" y="45" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#0A0A0A" text-anchor="middle">Rs.</text>
+  </g>
+</svg>
